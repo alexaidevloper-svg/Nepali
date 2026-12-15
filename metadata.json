@@ -1,0 +1,6 @@
+{
+  "name": "Nepali Patro",
+  "description": "Traditional Bikram Sambat (BS) and Gregorian (AD) Nepali Calendar with accurate daily Panchang, festivals, public holidays, BS-AD date converter, and offline PWA support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

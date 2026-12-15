@@ -1,0 +1,9 @@
+{
+  "appId": "com.nepalipatro.app",
+  "appName": "Nepali Patro",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false
+  }
+}
