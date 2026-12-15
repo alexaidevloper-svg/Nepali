@@ -1,27 +1,33 @@
 apply plugin: 'com.android.application'
 
+def androidxAppCompatVersion = rootProject.ext.androidxAppCompatVersion
+def androidxCoordinatorLayoutVersion = rootProject.ext.androidxCoordinatorLayoutVersion
+def junitVersion = rootProject.ext.junitVersion
+def androidxJunitVersion = rootProject.ext.androidxJunitVersion
+def androidxEspressoCoreVersion = rootProject.ext.androidxEspressoCoreVersion
+
 android {
     namespace "com.nepalipatro.app"
-    compileSdk 35
+    compileSdk 37
 
     defaultConfig {
         applicationId "com.nepalipatro.app"
         minSdk 26
-        targetSdk 35
+        targetSdk 37
         versionCode 1
         versionName "1.0.0"
     }
 
     buildTypes {
         release {
-            minifyEnabled false
+            minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
 
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_17
-        targetCompatibility JavaVersion.VERSION_17
+        sourceCompatibility JavaVersion.VERSION_21
+        targetCompatibility JavaVersion.VERSION_21
     }
 }
 
@@ -31,3 +37,6 @@ dependencies {
     implementation 'androidx.core:core:1.15.0'
     implementation project(':capacitor-android')
 }
+
+
+apply from: 'capacitor.build.gradle'
